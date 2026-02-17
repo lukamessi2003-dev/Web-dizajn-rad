@@ -1,0 +1,341 @@
+@media (max-width: 575px) {     /*Za ekrane manje od 576px*/
+    body {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {      /*Za ekrane između 576px i 767px*/
+    body {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {       /*Za ekrane između 768px i 991px*/
+    body {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {     /*Za ekrane između 992px i 1199px*/
+    body {
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 1200px) {    /*za ekrane veće od 1200px */
+    body {
+        font-size: 16px;
+    }
+}
+
+/*.sticky-top {     ovo sluzi za INDEX stranu, da zalepi navbar pri vrhu i kad se skroluje
+    position: sticky;
+    top: 0;
+    z-index: 1000; /*odredjuje nivo u 3D prostoru
+}*/
+
+/*ul.navbar-nav>li>a {    razmak izmedju slova u navbaru
+    letter-spacing: 0.2rem;
+}*/
+
+ul.navbar-nav>li.nav-item-dropdown>.dropdown-menu>li a {
+    letter-spacing: 0.15rem;
+}
+
+/*.list-unstyled li a {
+    color: black;
+    text-decoration: none;
+}
+
+.list-unstyled li a:hover {
+    color: #323232;
+}
+
+.my-unlysted-list {
+    list-style: none;
+}*/
+
+section {   /*pocetna strana -> razmak izmedju sekcije nesto o nama i naslova najprodavaniji parfemi */
+    margin-top: 2rem;
+}
+
+.dugme {    /*dugme - onama -> strana za stampu i cenovnik*/
+    border: 2px solid black ;
+    background-color: #eee !important;
+    color: black !important;
+    font-size: x-large !important;
+    border-radius: 17px;  
+    box-shadow:  8px 8px 15px rgba(0, 0, 0,.7);
+    transition: transform 0.2s ease-in-out;
+}
+
+.dugme:hover {      /*dugme - onama -> strana za stampu i cenovnik*/
+    border: 2px solid black ;
+    background-color: white !important;
+    color: black !important;
+    font-size: x-large !important;
+    transform: scale(1.1);
+}
+
+.btn.btn-lg.btn-outline-dark { /*dugme - parfemi -> kupi pa dugme kupi*/
+    border: 2px solid black;
+    background-color: black; 
+    color: white;   
+
+}
+
+.btn.btn-lg.btn-outline-dark:hover { /*dugme - parfemi -> kupi pa dugme kupi*/
+    background-color: white; 
+    color: black;   
+}
+
+.btn.btn-outline-dark { /*Dugmad na Početnoj strani*/
+    font-size: 20px; 
+    padding: 10px 20px; /*povecam dugme*/
+    transition: transform 0.2s ease-in-out;
+    /*background-color: black;
+    color: white;      Nema potrebe za ovim jer je ovo lokalna "promenljiva" u bootstrapu i sama po sebi ima ove vrednosti */ 
+}
+
+.btn.btn-outline-dark:hover { /*Dugmad na Početnoj strani*/
+    transform: scale(1.1);
+    /*background-color: black;
+    color: white;      Nema potrebe za ovim jer je ovo lokalna "promenljiva" u bootstrapu i sama po sebi ima ove vrednosti */ 
+}
+
+.img-thumbnail{     /*za sliku kad udjes onama*/
+    width: 100%;
+    object-fit: cover;
+    height: 50vh;
+}
+
+.primarna-pozadina {  /*boja navigacije*/
+    background-color: white !important;
+}
+
+/*.primarna-pozadina:hover {
+    color: black;
+    font-size: x-large;
+}*/
+
+.primarna-boja-slova , .primarna-boja-slova a{ /* za boju reci u navigaciji (a je active)*/
+    color: black !important;
+}
+
+/*.primarna-boja-slova :hover{
+    font-weight: bold;
+}*/
+
+.nav-link {     /*reci u navbaru, pocetna, brend, parfemi, galerija, onama, kontakt*/
+    color: black !important;
+}
+
+.nav-link:hover {  /*reci u navbaru, pocetna, brend, parfemi, galerija, onama, kontakt*/
+    color: black !important;
+}
+
+.active {       /*koja je strana aktivna*/
+    color: black !important;
+    font-weight: 650;
+}
+
+/*.active:hover { koja je strana aktivna
+    background-color: transparent !important;
+}*/
+
+.dropdown-menu {
+    background-color: white !important;
+}
+
+.dropdown-item {
+    color: black !important;
+}
+
+.dropdown-item:hover {
+    color: black !important;
+    background-color: white !important;
+    font-weight: 500;
+}
+
+.img-fluid {    /*za dior sliku na pocetnoj*/
+    width: 100%;
+    object-fit: cover;
+    height: 89.5vh; 
+}
+
+.custom-card {      /*za brendove za kontejner gde se nalazi slika logo-a*/
+    height: 158px;
+    width: 290px;
+    overflow: hidden;
+    display: block;
+    align-items: center;
+    object-fit: cover;
+}
+
+.custom-card img {      /*za brendove za izgled logo-a slike*/
+    width: 300px;
+    height: 100%;
+    object-fit: contain; /*!!!*/
+    margin: auto;
+    display: block;
+}
+
+.card-img-top {     /*Za muski, zenksi, unisex i svi parfemi kako izgleda slika parfema*/
+    object-fit: contain;
+    width: 100%;
+}
+
+
+
+/*za galeriju je customs*/
+.customs {      /*customS je za galeriju*/
+    height: 158px;
+    width: 300px;
+    overflow: hidden;
+    display: inline-block;
+    align-items: center;
+    object-fit: contain;
+}
+
+.customs img{   /*customS je za galeriju*/
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    margin: auto;
+    display: block;
+}
+
+/*.customss:hover{       ovo je da se smanji slika kada predjes misem preko nje
+    transform: scale(0.3);  Umanjivanje slike na 30% originalne veličine (kada je 0.nesto, to je umanjivanje, kada je 1.nesto to je uvecanje) 
+    transition: transform 0.5s ease;  Dodavanje glatkog prelaza 
+}*/
+
+.lb-outerContainer { /*za menjanje stila pop up windowa slike*/
+    max-width: 800px !important;
+    max-height: 800px !important;
+}
+  
+.lb-outerContainer { /*ovo je za kvadrat gde su slike*/
+    width: auto !important;
+    height: auto !important;
+}
+
+.lb-image { /*kada kliknes na sliku, pa kolika ce slika da bude*/
+    width: auto !important;
+    height: 600px !important;
+}
+
+.lb-container {     /*za kontejner bele boje u galeriji (nalazi se kada kliknes sliku pa iza nje)*/
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+    justify-content: center; /*vertikalno na sredini*/
+    height: 100vh;
+} 
+/*do ovde je galerija*/
+
+.pocetna{   /*za slike na pocetnoj strani za najprodavaniji parfemi i mapa sajta*/
+    height: auto;
+    width: auto;
+    /*ovo je za slike*/
+    font-weight: bolder;
+    color: rgb(0, 0, 0);
+    /*ovo je za tekst - mapa sajta -> pocetna*/
+}
+
+footer {
+    position: absolute;
+    background-color: #eee;
+    margin-top: 2rem;  
+    width: 100%;
+    padding: 2rem;
+    
+    /*display: flex;
+    flex-direction: column;
+    bottom: 0;
+    padding-top: 20px;*/
+}
+
+/*footer:hover{ ovo ne radi za sve zato sto su vecina stvari u footeru linkovi, samo adresa nije link i na njoj jedino radi
+    color: blue;
+}*/
+
+footer a{   /*ovo je za onama, usluge, mapa, faq, kontakt, @, broj*/
+    color: black;
+    transition: color 0.4s ease-in; /*sta je ovo*/
+    padding: 0.2rem;
+    letter-spacing: 0.2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    
+}
+
+/*footer a:hover {
+    color: black;
+    text-decoration: none;
+}*/
+
+footer p { /*ovo je za lokaciju u footeru*/
+    letter-spacing: 0.2rem;
+    text-transform:  uppercase;
+}
+
+.cena {     /*cena proizvoda*/
+    font-size: 30px;
+}
+
+.tekst {    /*kad kliknes dugme kupi, to je za tekst Visoke, srednje i donje note*/
+    font-size: 18px;
+}
+
+/*.najnovije {
+    padding-left: 300px;
+    padding-top: 50px;
+    font-size: 35px;
+    font-weight: bold;
+}*/
+
+.form-control{  /*kada kliknes kupi, ovo je za polje gde pises kolicinu */
+    width: 100%;
+    border: 1px solid rgb(163, 163, 163); 
+}
+
+.d-block {      /*pocetna strana -> najprodavaniji parfemi*/
+    object-fit:none;
+}
+
+/*.card{    za galeriju2;
+    max-width: 100%; 
+    margin: 10px auto;      razmak izmedju kartica;
+    padding: 20px;      koliko su velike kartice;
+    border: 1px solid black;    debljina bordera;
+    border-radius: 100px;   koliko je zaobljen border;
+    box-shadow: 15px 8px 15px rgba(0, 0, 0, 0.7);   senka;
+    background-color: rgb(41, 198, 190);
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px; za pomeranje kartica ka dole
+}*/
+
+.customss {     /*za galeriju2*/
+    height: 158px;
+    width: 300px;
+    overflow: hidden;
+    display: inline-block;
+    align-items: center;
+    object-fit: contain;
+}
+
+.customss img{      /*za galeriju2*/
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+    margin: auto;
+    display: block;
+}
+
+/*.link a{      za galeriju2
+    color: green;
+    text-decoration: line-through; default je underline jer je link 
+}*/
+
